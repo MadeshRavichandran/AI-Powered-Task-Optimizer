@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.pyc
+.env
+lstm_model.h5
+FER_model.h5
+temp_face.jpg
+temp_voice.wav
+mtest.ipynb
+email_alert.py
