@@ -2,7 +2,7 @@ from pymongo import MongoClient
 from datetime import datetime
 from werkzeug.security import generate_password_hash, check_password_hash
 
-MONGO_URI = "mongodb+srv://madeshaiml24_db_user:TestPass123@cluster0.xxlnbfa.mongodb.net/task_optimizer?retryWrites=true&w=majority"
+MONGO_URI = ""
 
 client = MongoClient(MONGO_URI)
 db = client["task_optimizer"]
